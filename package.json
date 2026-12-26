@@ -1,7 +1,7 @@
 {
   "name": "multi-platform-bot",
   "version": "0.0.1",
-  "description": "",
+  "description": "Event-driven multi-platform messaging bot backend with a WeChatFerry integration",
   "author": "HaolongChen",
   "private": true,
   "license": "GPL-3.0-only",
